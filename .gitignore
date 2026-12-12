@@ -1,0 +1,16 @@
+# PiPotato Server .gitignore
+# Copyright 2026 Phatcraft
+
+# Python venv & __pycache__
+.potato-venv/
+__pycache__/
+
+# Server certificate
+cert/
+*.pem
+
+# Server environment
+.env
+
+# Server database
+*.db
